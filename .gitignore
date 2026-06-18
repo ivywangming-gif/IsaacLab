@@ -73,3 +73,25 @@ tests/
 # TacSL sensor
 **/tactile_record/*
 **/gelsight_r15_data/*
+
+# Local Isaac Lab experiment outputs
+logs/
+outputs/
+runs/
+wandb/
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.avi
+*.gif
+
+# Python/cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local environment/editor files
+.vscode/
+.env
